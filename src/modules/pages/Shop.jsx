@@ -51,7 +51,7 @@ export default function Shop() {
         </div>
       </div>
 
-      {/* OTB SECTION */}
+      {/* SU SECTION */}
       <section className="container mx-auto px-16 py-16 pt-32">
         <div className="relative mb-4 md:mb-6">
           <img
@@ -60,13 +60,38 @@ export default function Shop() {
             className="absolute top-[-40px] md:top-[-40px] left-0 w-[80px] md:w-[130px] h-auto -rotate-5 z-0 scale-90"
           />
           <h2 className="relative z-10 text-[30px] sm:text-[35px] md:text-[40px] lg:text-[45px] leading-[1.1] font-gotham-bold text-white">
-            Collezione "On the Brink"
+            Collezione Teams SapienzaU
           </h2>
           <img
             src={team_la}
             alt="deco"
             className="absolute top-0 right-0 w-[80px] md:w-[130px] h-auto rotate-15 z-0 scale-110"
           />
+          <hr className="border-t relative border-gray-200 mb-10 w-full z-10" />
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 justify-items-center">
+          {productsData
+            .filter((product) => product.collection === "SU")
+            .map((product, index) => (
+              <ItemDetails
+                key={`otb-${product.id}-${index}`}
+                id={product.id}
+                imageUrl={product.imageUrl}
+                title={product.title}
+                description={product.description}
+                price={product.price}
+              />
+            ))}
+        </div>
+      </section>
+
+      {/* OTB SECTION */}
+      <section className="container mx-auto px-16 py-16 pt-32">
+        <div className="relative mb-4 md:mb-6">
+          <h2 className="relative z-10 text-[30px] sm:text-[35px] md:text-[40px] lg:text-[45px] leading-[1.1] font-gotham-bold text-white">
+            Collezione "On the Brink"
+          </h2>
           <hr className="border-t relative border-gray-200 mb-10 w-full z-10" />
         </div>
 
@@ -97,7 +122,7 @@ export default function Shop() {
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 justify-items-center">
           {productsData
-            .filter((product) => product.collection !== "OTB")
+            .filter((product) => product.collection !== "OTB" && product.collection !== "SU")
             .map((product, index) => (
               <ItemDetails
                 key={`regular-${product.id}-${index}`}

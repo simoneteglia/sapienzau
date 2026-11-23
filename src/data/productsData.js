@@ -2,6 +2,111 @@ import { color } from "three/src/nodes/tsl/TSLCore.js";
 
 export const productsData = [
   {
+    id: 38,
+    imageUrl:
+      "https://d29gv5mnjp8nf8.cloudfront.net/showimaged/Back/00622596/maglietta-unisex/white/1000/",
+    title: "Maglietta Team SEC (Speaker and Event Curation)",
+    imageUrl2:
+      "https://d29gv5mnjp8nf8.cloudfront.net/showimaged/Front/00622596/maglietta-unisex/white/1000/",
+    description: "T-shirt Unisex",
+    price: "19.50",
+    link: "https://sapienzau-shop.hoplix.shop/1351042-maglietta-unisex-maglietta-team-sec--speaker-and-event-curation--62.htm",
+    color: "#fff",
+    collection: "SU",
+  },
+  {
+    id: 39,
+    imageUrl:
+      "https://d29gv5mnjp8nf8.cloudfront.net/showimaged/Back/00622591/maglietta-unisex/white/1000/",
+    title: "Maglietta Team PEM (Planning and Event Management)",
+    imageUrl2:
+      "https://d29gv5mnjp8nf8.cloudfront.net/showimaged/Front/00622591/maglietta-unisex/white/1000/",
+    description: "T-shirt Unisex",
+    price: "19.50",
+    link: "https://sapienzau-shop.hoplix.shop/1351037-maglietta-unisex-maglietta-team-pem--planning-and-event-management-.htm",
+    color: "#fff",
+    collection: "SU",
+  },
+  {
+    id: 40,
+    imageUrl:
+      "https://d29gv5mnjp8nf8.cloudfront.net/showimaged/Back/00622590/maglietta-unisex/white/750/",
+    title: "Maglietta Team LA (Legal & Administrative)",
+    imageUrl2:
+      "https://d29gv5mnjp8nf8.cloudfront.net/showimaged/Front/00622590/maglietta-unisex/white/1000/",
+    description: "T-shirt Unisex",
+    price: "19.50",
+    link: "https://sapienzau-shop.hoplix.shop/1351036-maglietta-unisex-maglietta-team-la--legal---administrative--62900.htm",
+    color: "#fff",
+    collection: "SU",
+  },
+  {
+    id: 41,
+    imageUrl:
+      "https://d29gv5mnjp8nf8.cloudfront.net/showimaged/Back/00622588/maglietta-unisex/white/1000/",
+    title: "Maglietta Team IT",
+    imageUrl2:
+      "https://d29gv5mnjp8nf8.cloudfront.net/showimaged/Front/00622588/maglietta-unisex/white/1000/",
+    description: "T-shirt Unisex",
+    price: "19.50",
+    link: "https://sapienzau-shop.hoplix.shop/1351034-maglietta-unisex-maglietta-team-it-62900.htm",
+    color: "#fff",
+    collection: "SU",
+  },
+  {
+    id: 42,
+    imageUrl:
+      "https://d29gv5mnjp8nf8.cloudfront.net/showimaged/Back/00622587/maglietta-unisex/white/1000/",
+    title: "Maglietta Team HR",
+    imageUrl2:
+      "https://d29gv5mnjp8nf8.cloudfront.net/showimaged/Front/00622587/maglietta-unisex/white/1000/",
+    description: "T-shirt Unisex",
+    price: "19.50",
+    link: "https://sapienzau-shop.hoplix.shop/1351033-maglietta-unisex-maglietta-team-hr-62900.htm",
+    color: "#fff",
+    collection: "SU",
+  },
+  {
+    id: 43,
+    imageUrl:
+      "https://d29gv5mnjp8nf8.cloudfront.net/showimaged/Back/00622569/maglietta-unisex/white/1000/",
+    title: "Maglietta Team ERS (External Relations & Sponsor)",
+    imageUrl2:
+      "https://d29gv5mnjp8nf8.cloudfront.net/showimaged/Front/00622569/maglietta-unisex/white/1000/",
+    description: "T-shirt Unisex",
+    price: "19.50",
+    link: "https://sapienzau-shop.hoplix.shop/1351014-maglietta-unisex-maglietta-team-ers--external-relations---sponsor--.htm",
+    color: "#fff",
+    collection: "SU",
+  },
+  {
+    id: 44,
+    imageUrl:
+      "https://d29gv5mnjp8nf8.cloudfront.net/showimaged/Back/00622565/maglietta-unisex/white/1000/",
+    title: "Maglietta Team DEX (Design & Exhibit)",
+    imageUrl2:
+      "https://d29gv5mnjp8nf8.cloudfront.net/showimaged/Front/00622565/maglietta-unisex/white/1000/",
+    description: "T-shirt Unisex",
+    price: "19.50",
+    link: "https://sapienzau-shop.hoplix.shop/1351003-maglietta-unisex-maglietta-team-dex--design---exhibit--62900.htm",
+    color: "#fff",
+    collection: "SU",
+  },
+  {
+    id: 45,
+    imageUrl:
+      "https://d29gv5mnjp8nf8.cloudfront.net/showimaged/Back/00622564/maglietta-unisex/white/1000/",
+    title: "Maglietta team CEMM (Communication)",
+    imageUrl2:
+      "https://d29gv5mnjp8nf8.cloudfront.net/showimaged/Front/00622564/maglietta-unisex/white/1000/",
+    description: "T-shirt Unisex",
+    price: "19.50",
+    link: "sapienzau-shop.hoplix.shop/1351002-maglietta-unisex-maglietta-team-cemm--communication--editorial--mar.htm",
+    color: "#fff",
+    collection: "SU",
+  },
+  //////
+  {
     id: 23,
     imageUrl:
       "https://d29gv5mnjp8nf8.cloudfront.net/showimaged/Back/00574089/felpa-unisex/white/1000/",
