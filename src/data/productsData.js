@@ -57,7 +57,7 @@ export const productsData = [
     id: 42,
     imageUrl:
       "https://d29gv5mnjp8nf8.cloudfront.net/showimaged/Back/00622587/maglietta-unisex/white/1000/",
-    title: "Maglietta Team HR",
+    title: "Maglietta Team HRA (Human Resources & Academy)",
     imageUrl2:
       "https://d29gv5mnjp8nf8.cloudfront.net/showimaged/Front/00622587/maglietta-unisex/white/1000/",
     description: "T-shirt Unisex",
@@ -96,7 +96,7 @@ export const productsData = [
     id: 45,
     imageUrl:
       "https://d29gv5mnjp8nf8.cloudfront.net/showimaged/Back/00622564/maglietta-unisex/white/1000/",
-    title: "Maglietta team CEMM (Communication)",
+    title: "Maglietta team CEMM (Communication, Editorial, Marketing & Media)",
     imageUrl2:
       "https://d29gv5mnjp8nf8.cloudfront.net/showimaged/Front/00622564/maglietta-unisex/white/1000/",
     description: "T-shirt Unisex",
