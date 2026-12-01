@@ -7,6 +7,7 @@ import { Link, useLocation } from "react-router-dom";
 // -------------RESOURCES-------------
 import global from "../../resources/global.json";
 import "../../index.css";
+import documentUrl from "../../resources/Informativa privacy utenti merch.pdf";
 
 // -------------MEDIA-------------
 import {
@@ -98,6 +99,16 @@ export default function Footer() {
           <small className="">
             &copy; Copyright 2026 | SapienzaU | All Rights Reserved
           </small>
+          <small className="tertiary-text">
+    <a
+      className="underline ml-[10px]"
+      href={documentUrl}
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Informativa Privacy Merch
+    </a>
+  </small>
         </div>
       </footer>
     </section>
